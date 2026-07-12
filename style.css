@@ -1,0 +1,1003 @@
+* body {
+    padding: 0;
+    box-sizing: border-box;
+   
+   
+  }
+  
+  /*PORTADA*/
+
+  
+  @media (max-width: 730px) {
+.portada{
+  width: 100%;
+}
+  .audio{
+    width: 35%;
+    height: 20px;
+    margin-left: 32%;
+    background-color:  #1a1919;
+    color: #ffffff;
+    margin-top: 5%;
+    
+}
+
+  .cuenta-regresiva {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 1em;
+    padding: 0.8em;
+    margin-top: 10%;
+}
+.cr-time > span {
+    font-size: 25px;
+    color: #77294c;
+    font-weight: 500;
+
+    
+}
+.cr-desc {
+    color: #676767;
+    font-family: "Alegreya", serif; 
+    font-size: 17px;
+  
+}
+.cr-block {
+    background: #cbcbcb2e;
+    border-radius: 5px;
+    padding: 0.1em 0.5em;
+    background-size: 80%;
+      background-size: 220%;
+  background-image: url(./imagenes/brillo.gif);
+    
+}
+
+
+.contenedor{
+    width:90%;
+    max-width:500px;
+    margin:auto;
+    padding:30px 20px 60px;
+    text-align:center;
+}
+
+/* Cinta superior */
+
+.cinta{
+    display:inline-block;
+    position:relative;
+    color:#7e4352;
+    padding:15px 90px;
+    font-family:'Dancing Script', cursive;
+    font-size:60px;
+    margin-bottom:60px;
+}
+
+.cinta::before,
+.cinta::after{
+    content:"";
+    position:absolute;
+    top:0;
+    width:0;
+    height:0;
+    border-top:32px solid transparent;
+    border-bottom:32px solid transparent;
+}
+
+
+
+
+section{
+    margin-bottom:70px;
+    margin-top: 20%;
+}
+
+h2{
+    font-size:60px;
+    font-weight:400;
+    margin-bottom:12px;
+}
+
+p{
+    font-size:28px;
+    margin-bottom:35px;
+}
+
+.boton{
+    display:inline-block;
+    width:100%;
+    background:#4a0024;
+    color:white;
+    background-image: url(./imagenes/brillo.gif);
+    text-decoration:none;
+    padding:18px;
+    border-radius:50px;
+    font-size:22px;
+    font-weight:bold;
+    box-shadow:0 4px 8px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.boton:hover{
+    background:#66998e;
+    transform:translateY(-2px);
+}
+
+@media(max-width:480px){
+
+    .cinta{
+        font-size:42px;
+        padding:12px 60px;
+    }
+
+    h2{
+        font-size:45px;
+    }
+
+    p{
+        font-size:22px;
+    }
+
+    .boton{
+        font-size:18px;
+    }
+
+}
+
+
+.confirmacion,
+.recorrido{
+    width:90%;
+    max-width:600px;
+    margin:auto;
+    text-align:center;
+    padding:70px 20px;
+    margin-top: -50%;
+}
+
+.confirmacion h2,
+.recorrido h2{
+    font-size:50px;
+    font-weight:400;
+    margin-bottom:18px;
+    
+  
+}
+
+.subtitulo{
+    font-family:'Dancing Script', cursive;
+    color:#77294c;
+    font-size:42px;
+    margin-bottom:40px;
+    font-weight: 600;
+  
+}
+
+.btn{
+    display:inline-block;
+    background:#79aba0;
+    color:white;
+    text-decoration:none;
+    padding:18px 55px;
+    border-radius:50px;
+    font-size:22px;
+    font-weight:bold;
+    box-shadow:0 5px 10px rgba(0,0,0,.18);
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#6a9c91;
+    transform:translateY(-2px);
+}
+
+.onda{
+    width:100%;
+    margin:20px 0;
+}
+
+.onda svg{
+    display:block;
+    width:100%;
+    height:90px;
+}
+
+@media(max-width:768px){
+
+    .confirmacion h2,
+    .recorrido h2{
+        font-size:28px;
+    }
+
+    .subtitulo{
+        font-size:24px;
+    }
+
+    .btn{
+        width:90%;
+        padding:16px;
+        font-size:18px;
+    }
+
+    .onda svg{
+        height:60px;
+    }
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:bord5er-box;
+}
+
+
+.mover{
+    width: 140px;
+    animation: moverLados 8s infinite ease-in-out;
+    
+    margin-left: -50px;
+
+}
+
+@keyframes moverLados {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(50px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+        /* Contenedor principal gris oscuro */
+        .banner-container {
+            background-color: #333333; /* Color gris oscuro de fondo */
+            width: 100%;
+            max-width: 600px; /* Puedes ajustar el ancho a tu gusto */
+            padding: 60px 40px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        /* Caja interna que contiene el texto y las líneas */
+        .content-box {
+            display: inline-block;
+            width: 85%; /* Controla el largo de las líneas horizontales */
+            border-top: 1px solid #ffffff; /* Línea superior */
+            border-bottom: 1px solid #ffffff; /* Línea inferior */
+            padding: 35px 0; /* Espaciado entre las líneas y el texto */
+        }
+
+        /* Estilos para el texto */
+        .title {
+            color: #ffffff;
+            font-size: 28px; /* Tamaño de la letra */
+            font-weight: 400; /* Grosor de la letra */
+            letter-spacing: 2px; /* Espaciado entre letras */
+            margin: 0;
+            text-transform: uppercase; /* Forzar mayúsculas */
+        }
+
+
+.moverdos{
+    width: 240px;
+    animation: moverLados 12s infinite ease-in-out;
+  margin-top: -10%;
+    margin-left: 330px;
+
+}
+
+@keyframes moverdos {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(50px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+
+
+
+
+  .h5{
+  font-size: 30px;
+  text-align: center;
+  font-family: 'Dancing Script', cursive;  
+
+  
+  }
+  .audio{
+    width: 35%;
+    height: 20px;
+    margin-left: 32%;
+    background-color:  #a0a0a0;
+    color: #646464bd;
+    margin-top: 5%;
+    
+}
+.fraseinicio{
+  font-size: 25px;
+  text-align: center;
+ margin-top: 5%;
+ 
+ font-family: 'Dancing Script', cursive; 
+ 
+}
+
+.plateado{
+width: 100%;
+margin-top: 10%;
+}
+.plateadodos{
+width: 100%;
+margin-top: 15%;
+}
+.plateadotres{
+width: 100%;
+margin-top: 15%;
+}
+.plateadocuatro{
+width: 100%;
+margin-top: 15%;
+}
+
+
+
+
+.tituloh1{
+  color: #ffffff;
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  text-align: center;
+ margin-top: 5%;
+ background-color: #a48b70;
+padding-top: 2%;
+ }
+
+.flor{
+  width: 33%;
+  margin-left: 35%;
+  margin-top: 10%;
+}
+.fondo{
+  width: 100%;
+}
+.arrow span {
+  margin-top: -50%;
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-bottom: 5px solid rgb(234, 234, 234);
+  border-right: 5px solid #c4c4c4;
+  transform: rotate(45deg);
+  margin-left: 48%;
+  animation: animate28797 2s infinite;
+  }
+  
+  .arrow span:nth-child(2) {
+  animation-delay: -0.2s;
+  }
+  
+  .arrow span:nth-child(3) {
+  animation-delay: -0.4s;
+  }
+  
+  @keyframes animate28797 {
+  0% {
+    opacity: 0;
+    transform: rotate(45deg) translate(-20px, -20px);
+  }
+  
+  50% {
+    opacity: 1;
+  }
+  
+  100% {
+    opacity: 0;
+    transform: rotate(45deg) translate(20px, 20px);
+  }
+  }
+
+
+.linea4{
+  margin-top: -5%;
+  color: #dcdcdc;
+}
+
+
+
+
+
+.parrafo2{
+  text-align: center;
+  font-family: 'Dancing Script', cursive; 
+  font-size: 24px;
+  color: #ffffff;
+  margin-top: 14%;
+  font-weight: 580;
+   
+}
+
+
+.florblanca{
+width: 35%;
+margin-left: 70%;
+margin-top: -17%;
+}
+
+.principal{
+  width: 100%;
+  margin-top: -45%;
+ 
+}
+.calendario{
+  width: 80%;
+  margin-left: 9%;
+  margin-top: 60%;
+}
+.fotouno{
+  width: 90%;
+  margin-left: 5%;
+  margin-top: -5%;
+.gifuno {
+    background-size: 10%;
+  background-image: url(./imagenes/brillo.gif);
+  margin-top: -10%;
+}
+.parrafo3{
+  text-align: center;
+  font-family: 'Dancing Script', cursive; 
+  font-size: 24px;
+  color: #414141;
+ 
+  font-weight: 550;
+}
+.parrafo4{
+  
+ font-family: "Playfair Display", serif;
+   font-size: 29px;
+   color: #ffffff;
+   font-weight: 500;
+   margin-top: -55%;
+  text-align: center;
+   
+}
+
+}
+.fiesta{
+  text-align: center;
+ font-family: "Playfair Display", serif;
+   font-size: 28px;
+   color: #ffffff;
+   font-weight: 500;
+   margin-top: 10%;
+   background-color:#d49c81 ;
+   
+}
+.ceremonia{
+  text-align: center;
+ font-family: "Playfair Display", serif;
+   font-size: 28px;
+   color: #ffffff;
+   font-weight: 500;
+   margin-top: 8%;
+   background-color: #d49c81;
+   
+}
+.regalo{
+  text-align: center;
+ font-family: "Playfair Display", serif;
+   font-size: 40px;
+   color: #ffffff;
+   font-weight: 500;
+   margin-top: -55%;
+
+   
+}
+
+.carousel-item img{
+  width: 90%;
+  margin-left: 5%;
+  margin-top: -10;
+}
+
+.asistencia{
+  text-align: center;
+ font-family: "Playfair Display", serif;
+   font-size: 40px;
+   color: #ffffff;
+   font-weight: 500;
+   margin-top: -55%;
+
+   
+}
+
+
+.dress{
+  text-align: center;
+ font-family: "Playfair Display", serif;
+   font-size: 40px;
+   color: #ffffff;
+   font-weight: 500;
+   margin-top: -55%;
+
+   
+}
+
+.whatsap{
+  width: 25%;
+  margin-left: 10%;
+
+}
+.aa{
+  text-decoration: none;
+}
+
+
+
+.musica{
+ text-align: center;
+  font-family: "Allura", cursive;
+   font-size: 40px;
+   color: #242424;
+   font-weight: 500; 
+   margin-top: 20%;
+
+}
+
+
+.sobre{
+  width: 17%;
+   display: block;
+    margin: auto;
+  margin-top: 5%;
+}
+.viaje {
+  width: 18%;
+  margin-left: 41%;
+  margin-top: 5%;
+}
+.vestimenta{
+  width: 17%;
+  margin-left: 42%;
+  margin-top: -3%;
+}
+.iglesia{
+  width: 18%;
+  margin-left: 42%;
+  margin-top: 1%;
+}
+.anillo{
+  width: 18%;
+     display: block;
+    margin: auto;
+    margin-top: 5%;
+}
+
+.bola{
+  width: 17%;
+margin: auto;
+display: flex;
+margin-top: -15%;
+} 
+.teesperamos{
+  width: 100%;
+  margin-top: 10%;
+}
+.teesperodos{
+   width: 45%;
+  margin-top: 40%;
+  margin-left: 29%;
+}
+.teespero{
+  width: 38%;
+  margin-top: 10%;
+  margin-left: 33%;
+}
+.sport{
+  width: 36%;
+  margin-left: 35%;
+ }
+
+.cajados{
+  background-color: #a48b70;
+  padding: 5 5 ;
+  margin-top: 8%;
+}
+
+
+
+
+
+.parrafoD{
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-size: 17px;
+   color: #272727;
+   font-weight: 500;
+  
+   
+}
+
+
+.primary1 {
+  min-width: 130px;
+  height: 40px;
+  font-size: 20px;
+  color: #fff;
+  padding: 7px 10px ;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+  outline: none;
+  overflow: hidden;
+  border-radius: 5px;
+  border: none;
+  background-color:#161616;
+  margin-top: 5%;
+  text-decoration: none;
+  font-family: 'Julius Sans One', sans-serif;
+  background-size: 220%;
+  background-image: url(./imagenes/brillo.gif);
+}
+.primary2 {
+  text-decoration: none;
+  text-align: center;
+  font-size: 20px;
+  min-width: 130px;
+  height: 40px;
+  color: #ffffff;
+  padding: 7px 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+  outline: none;
+  overflow: hidden;
+  border-radius: 5px;
+  border: none;
+  background-color:#d49c81;
+  margin-top: 5%;
+    background-image: url(./imagenes/brillo.gif);
+  font-family: 'Julius Sans One', sans-serif;
+  background-size: 45%;
+}
+.primary3 {
+  text-decoration: none;
+  text-align: center;
+  min-width: 130px;
+    font-size: 20px;
+  height: 40px;
+  color: #ffffff;
+  padding: 7px 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+  outline: none;
+  overflow: hidden;
+  border-radius: 5px;
+  border: none;
+  background-color:#d49c81;
+  margin-top: 5%;
+  background-image: url(./imagenes/brillo.gif);
+  font-family: 'Julius Sans One', sans-serif;
+  background-size: 45%;
+}
+
+.primary4 {
+  text-decoration: none;
+  text-align: center;
+  min-width: 130px;
+  height: 40px;
+    font-size: 20px;
+  color: #ffffff;
+  padding: 7px 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+  outline: none;
+  overflow: hidden;
+  border-radius: 5px;
+  border: none;
+  background-color:#797857;
+  margin-top: 5%;
+   background-image: url(./imagenes/brillo.gif);
+  font-family: 'Julius Sans One', sans-serif;
+  background-size: 45%;
+}
+
+.btn-playlist{
+  min-width: 120px;
+  height: 40px;
+  color: #fff;
+  padding: 8px 7px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+  outline: none;
+  overflow: hidden;
+  border-radius: 5px;
+  border: none;
+  background-color: #9a9a82;
+  margin-top: 5%;
+  text-decoration: none;
+  background-image: url(./imagenes/brillo.gif);
+  font-family: 'Julius Sans One', sans-serif;
+  background-size: 45%;
+  font-size: 15px;
+}
+
+.boton4{
+  text-align: center;
+}
+.boton3{
+  text-align: center;
+}
+.boton2{
+  text-align: center;
+}
+.boton1{
+  text-align: center;
+}
+.parrafo5{
+   font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  color: #414141;
+  margin-top: 50%;
+  text-align: center;
+ 
+}
+.parrafocere{
+   font-family: "Poppins", sans-serif;
+  font-size: 25px;
+  color: #414141;
+  margin-top: 6%;
+  text-align: center;
+ 
+}
+.parrafoasistencia{
+  font-family: "Poppins", sans-serif;
+  font-size: 25px;
+  color: #414141;
+  margin-top: 2%;
+  text-align: center;
+}
+.parraforegalo{
+  font-family: "Poppins", sans-serif;
+  font-size: 25px;
+  color: #414141;
+  margin-top: -2%;
+  text-align: center;
+}
+.parrafotrivia{
+  font-family: "Poppins", sans-serif;
+  font-size: 25px;
+  color: #414141;
+  margin-top: 5%;
+  text-align: center;
+}
+.parrafo6{
+  text-align: center;
+ font-family: "Playfair Display", serif;
+   font-size: 20px;
+   color: #ffffff;
+   font-weight: 500;
+   margin-top: 5%;
+   
+}
+.parrafo7{
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  color: #ffffff;
+  margin-top: 5%;
+  text-align: center;
+}
+
+.parrafo8{
+    font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  color: #414141;
+  margin-top: 5%;
+  text-align: center;
+}
+.parrafo9{
+  text-align: center;
+ font-family: "Playfair Display", serif;
+   font-size: 23px;
+  color:  #242424;
+   font-weight: 500;
+   margin-top: 10%;
+}
+
+
+
+
+
+.percha{
+  width: 15%;
+  margin-left: 43%;
+  margin-top: 6%;
+}
+
+.cbu{
+  width: 110%;
+  margin-left: -3%;
+  
+}
+.fraseregalo{
+ width: 46%;
+  margin-left: 28%;
+  margin-top: -17%;
+}
+
+.aita{
+  width: 35%;
+  margin-left: 10%;
+  margin-top: -2%;
+}
+
+.andres{
+  width: 25%;
+  margin-left: -50%;
+}
+.chat{
+  width:20%;
+    margin-left: 40%;
+    margin-top: -5%;
+  }
+
+.linea-1{
+  width: 60%;
+  color: #414141;
+  margin-left: 20%;
+}
+  .chat2{
+    width:20%;
+      margin-left: 40%;
+      margin-top: -5%;
+    }
+  .a{
+    text-decoration: none;
+  }
+ .Play{
+  
+    font-family: 'Julius Sans One', sans-serif;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10%;
+    color: #5b675c;
+    font-weight: 700;
+   
+   }
+    h5{
+    font-size: 15px;
+    text-align: center;
+    margin-top: -5%;
+    
+    
+    }
+  
+
+.final{
+ text-align: center;
+  font-family: "Allura", cursive;
+   font-size: 30px;
+   color: #242424;
+   font-weight: 500; 
+   margin-top: 8%;
+}
+
+.faltan{
+ 
+  text-align: center;
+    color:#7e4352;
+    padding:15px 90px;
+    font-family:'Dancing Script', cursive;
+    font-size:40px;
+    margin-top: -30%;
+    
+}
+
+.cajaaudio{
+  margin-top: 5%;
+}
+
+
+
+
+
+
+
+
+
+
+
+.tecla {
+margin-top: -49%;
+ margin-left: 50%;
+}
+
+
+.box__copyright {
+  max-width: 1200px;
+  padding: 18px 7px;
+  text-align: center;
+  
+  background-color: #ffffff;
+  font-size: 100%;
+}
+
+
+.box__copyright p {
+  margin-top: 10px;
+  color: #c3b1b1;
+  font-size: 12px;
+  text-align: center;
+}
+
+.box__copyright a {
+  text-decoration: none;
+  color: #c5bfa2;
+}
+
+
+
+
+ /* Contenedor redondo */
+  .music-player {
+    width: 50px;
+  height: 50px;
+  background: #161616b6;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(254, 254, 254, 0.3);
+  animation: float 2s ease-in-out infinite; /* movimiento arriba-abajo */
+  /* Fijar arriba */
+  position: fixed;
+  top: 32px;   /* distancia desde arriba */
+  right: 20px; /* lo mantiene a la derecha */
+  z-index: 9999; /* asegura que quede por encima de todo */
+  
+  }
+
+
+  /* Botón play */
+  .play-btn {
+    font-size: 15px;
+    color: white;
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-weight: 500;
+  }
+  
+   /* Animación de flotación */
+  @keyframes float {
+    0%   { transform: translateY(0px); }
+    50%  { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+  }
+ }
